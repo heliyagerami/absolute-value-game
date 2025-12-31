@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<title>پاسخنامه قدر مطلق</title>
+</head>
+<body style="text-align:center;font-family:sans-serif;margin-top:40px;">
+
+<h2>پاسخنامه کارت‌های قدر مطلق</h2>
+
+<p>شماره کارت را وارد کنید</p>
+
+<input type="number" id="card">
+<br><br>
+<button onclick="show()">نمایش جواب</button>
+
+<p id="answer" style="font-size:18px;margin-top:20px;"></p>
+
+<script>
+let cards = {
+  1: 5,
+  2: 3,
+  3: 7,
+  4: 0,
+  5: 12
+};
+
+function show(){
+  let n = document.getElementById("card").value;
+  let a = document.getElementById("answer");
+
+  if(cards[n] !== undefined){
+    a.innerText = "جواب کارت: " + cards[n];
+  } else {
+    a.innerText = "شماره کارت نامعتبر است ❌";
+  }
+}
+</script>
+
+</body>
+</html>
